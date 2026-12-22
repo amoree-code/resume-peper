@@ -1,12 +1,17 @@
-#import "/lib/style.typ": template, job, proj, site
+#import "/lib/style.typ": template, job, proj, site, kind
 #import "/lib/contact.typ": contact-header
 #import "/lib/education.typ": education
 
 #show: template
+#set document(
+  title: "Ameer Abdulkareem Jabbar Lami - Front-end-Focused Full Stack Developer",
+  author: "Ameer Abdulkareem Jabbar Lami",
+  keywords: ("أمير عبدالكريم جبار لامي", "Full Stack Developer", "React", "Next.js", "TypeScript", "Baghdad", "Iraq"),
+)
 #set text(size: 9.2pt)
 #set page(margin: (x: 1.3cm, y: 0.8cm))
 #set par(leading: 0.5em)
-#set block(spacing: 0.8em)
+#set block(spacing: 0.7em)
 
 #contact-header(name: "Ameer Abdulkareem Jabbar Lami", location: "Baghdad, Iraq")[Front-end-Focused Full Stack Developer]
 
@@ -21,7 +26,7 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
 == Experience
 
 #job("StarSphere", "Front-end Developer", "Sep 2025 – Present")
-- Build the agent dashboard and Web SDK of StarDesk, a real-time support platform (WebSocket, Arabic/English/Kurdish)
+- Build the agent dashboard and Web SDK of the Technical Support System (WebSocket, Arabic/English/Kurdish)
 - Build admin dashboards and Arabic/English landing pages with React, Next.js, TypeScript, Tailwind CSS and shadcn/ui
 
 #v(2pt)
@@ -33,15 +38,16 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
 - Built responsive, mobile-first interfaces and optimized website performance and SEO
 
 // ── Projects ──────────────────────────────────────────────────────────────────
-// Product groups first, single projects after.
+// Order: project groups, then dashboards, then landing pages. Same names and order as the portfolio.
 
 == Projects
 
+#kind("Project groups")
 #proj(rule: false)[
-  *StarDesk* — Technical Support System #h(1fr) _React · TypeScript · WebSocket_
+  *Technical Support System* — Real-time Customer Communication Platform #h(1fr) _React · TypeScript · WebSocket_
   - _Agent Dashboard:_ live chat and ticketing for hundreds of daily tickets, integrated into 10+ production platforms, in 4 languages
-  - _Web SDK (in progress):_ embeddable TypeScript chat widget isolated in Shadow DOM, built for npm and CDN delivery
-  - _Landing Page (in progress):_ product site in Next.js with pricing and book-a-demo flow
+  - _Web SDK:_ embeddable TypeScript chat widget isolated in Shadow DOM, designed for npm and CDN delivery
+  - _Landing Page:_ product site in Next.js with pricing and book-a-demo flow
 ]
 
 #proj[
@@ -51,6 +57,13 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
 ]
 
 #proj[
+  *Ocean* — Open-source workspace for AI coding agents #site("https://github.com/amoree-code/ocean") #h(1fr) _TypeScript · Node.js · MCP_
+  - _Workspace and CLI:_ gives Claude, Codex, Gemini and other AI clients the same tasks and memory, on npm #site("https://amoree-code.github.io/ocean/")
+  - _Companion app and MCP servers:_ desktop dashboard, 109 RTL-ready UI components and browser control
+]
+
+#kind("Dashboards")
+#proj(rule: false)[
   *Dashboard Entrepreneurship* — Ministry of Higher Education #site("https://e.mohesr.gov.iq/ar")
   - Control panel for 1.5M+ student and project records with role-based access for 50+ user roles
   - Project review workflow and a messaging system handling thousands of messages daily
@@ -67,8 +80,9 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
   - QR-based inventory tracking across 200+ rooms with live availability and access control for 15+ departments
 ]
 
-#proj[
-  *Karwatt Taxi* — Landing Page #site("https://karwatt.taxi/") #h(1fr) _Next.js · Docker · nginx_
+#kind("Landing pages")
+#proj(rule: false)[
+  *Karwatt Taxi* #site("https://karwatt.taxi/") #h(1fr) _Next.js · Docker · nginx_
   - Responsive landing page for a fully electric taxi platform
 ]
 

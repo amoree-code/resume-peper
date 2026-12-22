@@ -36,9 +36,11 @@
 // The divider is attached to the top of each project so no dangling line is left behind.
 #let proj(body, rule: true) = block(breakable: false, width: 100%, {
   if rule {
-    v(4pt)
     line(length: 100%, stroke: 0.3pt + luma(200))
-    v(4pt)
+    v(1pt)
   }
   body
 })
+
+// Small heading over one kind of project: groups, dashboards, landing pages.
+#let kind(label) = block(above: 13pt, below: 6pt, sticky: true, text(size: 8.6pt, weight: "bold", fill: luma(95), tracking: 0.4pt, label))
