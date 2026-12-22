@@ -51,13 +51,13 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
 ]
 
 #proj[
-  *Entrepreneurship Dashboard* — Ministry of Higher Education #site("https://e.mohesr.gov.iq/ar")
+  *Dashboard Entrepreneurship* — Ministry of Higher Education #site("https://e.mohesr.gov.iq/ar")
   - Control panel for 1.5M+ student and project records with role-based access for 50+ user roles
   - Project review workflow and a messaging system handling thousands of messages daily
 ]
 
 #proj[
-  *Document Archive* — Baghdad Chamber of Commerce #h(1fr) _React · Mantine · Hero UI_
+  *Dashboard Archive Documents* — Baghdad Chamber of Commerce #h(1fr) _React · Mantine · Hero UI_
   - 85,000+ importer and exporter records with fast search, plus the platform landing page
   - Separate manager and employee panels with 8 permission tiers
 ]
