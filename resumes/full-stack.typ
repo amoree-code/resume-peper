@@ -3,6 +3,9 @@
 #import "/lib/education.typ": education
 
 #show: template
+#set text(size: 9.3pt)
+#set page(margin: (x: 1.3cm, y: 0.8cm))
+#set par(leading: 0.55em)
 
 #contact-header(name: "Ameer Abdulkareem Jabbar Lami", location: "Baghdad, Iraq")[Front-end-Focused Full Stack Developer]
 
@@ -17,21 +20,56 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
 == Experience
 
 #job("StarSphere", "Front-end Developer", "Sep 2025 – Present")
-- Build and maintain responsive web applications used across desktop and mobile
-- Collaborate with designers to implement pixel-perfect UI components
-- Ensure cross-browser compatibility and mobile-first responsive design
+- Build the agent dashboard and Web SDK of StarDesk, a real-time support platform (WebSocket, Arabic/English/Kurdish)
+- Build admin dashboards and Arabic/English landing pages with React, Next.js, TypeScript, Tailwind CSS and shadcn/ui
 
-#v(4pt)
+#v(2pt)
 #job("LightRing Technology", "Front-end Developer", "Jul 2025 – Aug 2025")
-- Developed reusable interface components for internal dashboard systems
-- Integrated backend services and managed complex application state
-- Collaborated with the backend team to ensure seamless data flow
+- Developed reusable dashboard components, integrated back-end services and managed complex application state
 
-#v(4pt)
+#v(2pt)
 #job("The Golden Castle", "Front-end Developer", "Feb 2025 – Jul 2025")
-- Developed interactive user interfaces for web applications
-- Built responsive, mobile-first layouts across all device sizes
-- Improved website performance and SEO through optimization and best practices
+- Built responsive, mobile-first interfaces and optimized website performance and SEO
+
+// ── Projects ──────────────────────────────────────────────────────────────────
+// Product groups first, single projects after.
+
+== Projects
+
+#proj(rule: false)[
+  *StarDesk* — Technical Support System #h(1fr) _React · TypeScript · WebSocket_
+  - _Agent Dashboard:_ live chat and ticketing for hundreds of daily tickets, integrated into 10+ production platforms, in 4 languages
+  - _Web SDK (in progress):_ embeddable TypeScript chat widget isolated in Shadow DOM, built for npm and CDN delivery
+  - _Landing Page (in progress):_ product site in Next.js with pricing and book-a-demo flow
+]
+
+#proj[
+  *Riyada* — Entrepreneurship Directorate #h(1fr) _React · Vite · Next.js_
+  - _Admin Dashboard:_ data for 500,000+ users with dynamic roles across 15+ permission levels
+  - _Landing Page:_ public site with Arabic and English localization #site("https://riyada.iq/en")
+]
+
+#proj[
+  *Entrepreneurship Dashboard* — Ministry of Higher Education #site("https://e.mohesr.gov.iq/ar")
+  - Control panel for 1.5M+ student and project records with role-based access for 50+ user roles
+  - Project review workflow and a messaging system handling thousands of messages daily
+]
+
+#proj[
+  *Document Archive* — Baghdad Chamber of Commerce #h(1fr) _React · Mantine · Hero UI_
+  - 85,000+ importer and exporter records with fast search, plus the platform landing page
+  - Separate manager and employee panels with 8 permission tiers
+]
+
+#proj[
+  *Hospital System* #h(1fr) _React · Vite · React Query_
+  - QR-based inventory tracking across 200+ rooms with live availability and access control for 15+ departments
+]
+
+#proj[
+  *Karwatt Taxi* — Landing Page #site("https://karwatt.taxi/") #h(1fr) _Next.js · Docker · nginx_
+  - Responsive landing page for a fully electric taxi platform
+]
 
 // ── Skills ────────────────────────────────────────────────────────────────────
 
@@ -41,84 +79,16 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
   *Front-end:* React.js, Next.js, Vue.js, Redux Toolkit, TanStack Query and Router, Vite, Framer Motion \
   *Back-end:* Node.js, NestJS, Express, RESTful APIs, WebSocket, Prisma ORM, Sequelize \
   *Databases:* PostgreSQL, MySQL, MongoDB \
-  *Languages:* HTML, CSS, JavaScript, TypeScript \
-  *UI Libraries:* Tailwind CSS, shadcn/ui, Mantine UI, Hero UI \
+  *Languages:* HTML, CSS, JavaScript, TypeScript #h(1em) *UI Libraries:* Tailwind CSS, shadcn/ui, Mantine UI, Hero UI \
   *Localization:* RTL layouts, i18n (Arabic, English, Sorani, Kurmanji) \
   *Tools:* Git/GitHub, Docker, nginx, Mapbox GL, Postman, Swagger, Apidog
-]
-
-// ── Projects ──────────────────────────────────────────────────────────────────
-
-== Projects
-
-#proj(rule: false)[
-  *Technical Support System* — Real-time Customer Communication Platform
-
-  _Agent Dashboard_
-  - Built the agent dashboard for an embedded live-chat and ticketing SaaS integrated into 10+ production platforms
-  - Implemented WebSocket-powered real-time chat between users and live agents
-  - Built a full ticketing system for creating, viewing, and managing hundreds of daily support tickets
-  - Localized the interface in Arabic, English, Sorani, and Kurmanji
-
-  _Web SDK _
-  - Building an embeddable, framework-agnostic chat widget in TypeScript for any host website
-  - Isolated the UI in a Shadow DOM so host-page styles never leak in or out
-  - Shipping as an npm package and a versioned CDN script, with launcher, full-screen mobile, and inline modes
-  - Covering bot self-service, ticketing, and live chat over the platform's WebSocket events, with RTL support
-]
-
-#proj[
-  *Dashboard Entrepreneurship* — Ministry of Higher Education #site("https://e.mohesr.gov.iq/ar")
-  - Built a control panel managing 1.5 million+ student and project records
-  - Implemented role-based access control supporting 50+ distinct user roles
-  - Streamlined the project creation and review workflow, cutting approval turnaround
-  - Developed a messaging system for students and authorities handling thousands of messages daily
-]
-
-#proj[
-  *Dashboard Riyada* — Entrepreneurship Directorate
-
-  _Admin Dashboard_
-  - Built an administrative control panel managing data for 500,000+ users
-  - Implemented dynamic roles and permissions with fine-grained access control across 15+ permission levels
-  - Optimized data-handling tools for noticeably faster queries at scale
-  - Crafted a modern UI/UX that stays smooth and responsive under heavy load
-
-  _Landing Page_ #site("https://riyada.iq/en")
-  - Built the public landing page in Next.js with Arabic and English localization
-]
-
-#proj[
-  *Dashboard Archive Documents* — Baghdad Chamber of Commerce
-  - Built a document archive system managing 85,000+ importer and exporter records with fast search
-  - Designed a dual-panel system with separate manager and employee interfaces to speed up data entry
-  - Implemented role-based permissions for secure document access across 8 permission tiers
-  - Delivered a clean, responsive interface supporting thousands of concurrent users
-  - Built the platform landing page
-]
-
-#proj[
-  *Hospital System*
-  - Built a hospital management system for QR-based room scanning and inventory tracking across 200+ rooms
-  - Added real-time display of rooms, equipment, and item availability
-  - Implemented role-based access control for medical staff across 15+ departments
-  - Designed a responsive interface that improved inventory accuracy and day-to-day operations
-]
-
-#proj[
-  *Karwatt Taxi Landing Page* #site("https://karwatt.taxi/")
-  - Built a responsive landing page for a fully electric taxi platform serving 50K+ monthly visitors
-  - Deployed with Docker and nginx
 ]
 
 // ── Education ───────────────────────────────────────────────────────────────────
 
 == Education
 
-#education(track: "Media Technology Track")
+#education()
+Media Technology Track #h(1fr) *Spoken Languages:* Arabic (Native), English (Intermediate, B1)
 
 // ── Languages ───────────────────────────────────────────────────────────────────
-
-== Spoken Languages
-
-Arabic (Native), English (Intermediate, B1)
