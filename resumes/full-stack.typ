@@ -61,11 +61,17 @@ Front-end-focused Full Stack Developer building production web applications for 
 
   _Workspace and CLI_ #site("https://amoree-code.github.io/ocean/")
   - Gives Claude, Codex, Gemini and other AI clients the same projects, tasks, memory and rules
+  - Lets you start a task in one AI client and continue it in another, from the same task file
+  - Shared memory with full-text and vector search, built in TypeScript, Node.js and SQLite
+  - Connects every installed client with one command, and every change can be undone
   - Keeps everything in plain files on your own machine, and is published on npm
 
-  _Companion App and MCP Servers_
-  - Menu-bar desktop app with the Ocean Home dashboard
-  - 109 RTL-ready UI components and browser control for AI clients
+  _Companion App_
+  - Menu-bar desktop app built with Tauri, with the Ocean Home dashboard one shortcut away
+
+  _MCP Servers_
+  - 109 RTL-ready UI components that any AI client can install by name
+  - Browser control that lets an AI client work in a real, signed-in browser
 ]
 
 #proj[
