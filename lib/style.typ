@@ -7,7 +7,8 @@
 // Usage: #import "/lib/style.typ": template
 //        #show: template
 #let template(body) = {
-  set text(font: "Georgia", size: 10pt, weight: "regular")
+  // Fixed line height: Typst 0.14 and 0.15 measure Georgia differently, so the gaps would change.
+  set text(font: "Georgia", size: 10pt, weight: "regular", top-edge: 0.756em)
   set par(justify: true)
   set page(margin: (x: 1.5cm, y: 1.2cm))
 
