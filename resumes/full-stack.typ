@@ -44,6 +44,12 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
 
 #kind("Project groups")
 #proj(rule: false)[
+  *Ocean* — Open-source workspace for AI coding agents #site("https://github.com/amoree-code/ocean") #h(1fr) _TypeScript · Node.js · MCP_
+  - _Workspace and CLI:_ gives Claude, Codex, Gemini and other AI clients the same tasks and memory, on npm #site("https://amoree-code.github.io/ocean/")
+  - _Companion app and MCP servers:_ desktop dashboard, 109 RTL-ready UI components and browser control
+]
+
+#proj[
   *Technical Support System* — Real-time Customer Communication Platform #h(1fr) _React · TypeScript · WebSocket_
   - _Agent Dashboard:_ live chat and ticketing for hundreds of daily tickets, integrated into 10+ production platforms, in 4 languages
   - _Web SDK:_ embeddable TypeScript chat widget isolated in Shadow DOM, designed for npm and CDN delivery
@@ -54,12 +60,6 @@ Front-end-focused Full Stack Developer with 2 years of experience building produ
   *Riyada* — Entrepreneurship Directorate #h(1fr) _React · Vite · Next.js_
   - _Admin Dashboard:_ data for 500,000+ users with dynamic roles across 15+ permission levels
   - _Landing Page:_ public site with Arabic and English localization #site("https://riyada.iq/en")
-]
-
-#proj[
-  *Ocean* — Open-source workspace for AI coding agents #site("https://github.com/amoree-code/ocean") #h(1fr) _TypeScript · Node.js · MCP_
-  - _Workspace and CLI:_ gives Claude, Codex, Gemini and other AI clients the same tasks and memory, on npm #site("https://amoree-code.github.io/ocean/")
-  - _Companion app and MCP servers:_ desktop dashboard, 109 RTL-ready UI components and browser control
 ]
 
 #kind("Dashboards")
