@@ -19,7 +19,7 @@
 
 == Summary
 
-Front-end-focused Full Stack Developer with 2 years of experience building production web applications for government, enterprise, and SaaS products. Experienced with React, Next.js, Vue.js, TypeScript, WebSocket systems, role-based access control, and multilingual RTL interfaces. Built products supporting 1.5M+ records, 500K+ users, and integrations across 10+ production platforms, with practical back-end experience in Node.js, NestJS, and SQL databases.
+Front-end-focused Full Stack Developer building production web applications for government, enterprise, and SaaS products. Experienced in turning complex systems into clear, fast interfaces that feel natural in every reading direction. Involved from first design to live product, with care for the small details that make software feel simple.
 
 // ── Experience ────────────────────────────────────────────────────────────────
 
