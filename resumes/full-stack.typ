@@ -1,4 +1,4 @@
-#import "/lib/style.typ": template, job, proj, site, kind
+#import "/lib/style.typ": template, job, proj, site
 #import "/lib/contact.typ": contact-header
 #import "/lib/education.typ": education
 
@@ -8,10 +8,6 @@
   author: "Ameer Abdulkareem Jabbar Lami",
   keywords: ("أمير عبدالكريم جبار لامي", "Full Stack Developer", "React", "Next.js", "TypeScript", "Baghdad", "Iraq"),
 )
-#set text(size: 9.2pt)
-#set page(margin: (x: 1.3cm, y: 0.8cm))
-#set par(leading: 0.5em)
-#set block(spacing: 0.7em)
 
 #contact-header(name: "Ameer Abdulkareem Jabbar Lami", location: "Baghdad, Iraq")[Front-end-Focused Full Stack Developer]
 
@@ -26,65 +22,21 @@ Front-end-focused Full Stack Developer building production web applications for 
 == Experience
 
 #job("StarSphere", "Front-end Developer", "Sep 2025 – Present")
-- Build the agent dashboard and Web SDK of the Technical Support System (WebSocket, Arabic/English/Kurdish)
-- Build admin dashboards and Arabic/English landing pages with React, Next.js, TypeScript, Tailwind CSS and shadcn/ui
+- Build and maintain dashboards and landing pages for client platforms, including RCCM, Riyada and Karwatt
+- Build the agent dashboard and the Web SDK of the Technical Support System
+- Work with designers on pixel-perfect UI, cross-browser and mobile-first
 
-#v(2pt)
+#v(4pt)
 #job("LightRing Technology", "Front-end Developer", "Jul 2025 – Aug 2025")
-- Developed reusable dashboard components, integrated back-end services and managed complex application state
+- Built the Ministry of Higher Education dashboard over 1.5M+ records and 50+ user roles
+- Developed reusable interface components for internal dashboard systems
+- Integrated back-end services and managed complex application state with the back-end team
 
-#v(2pt)
+#v(4pt)
 #job("The Golden Castle", "Front-end Developer", "Feb 2025 – Jul 2025")
-- Built responsive, mobile-first interfaces and optimized website performance and SEO
-
-// ── Projects ──────────────────────────────────────────────────────────────────
-// Order: project groups, then dashboards, then landing pages. Same names and order as the portfolio.
-
-== Projects
-
-#kind("Project groups")
-#proj(rule: false)[
-  *Ocean* — Open-source workspace for AI coding agents #site("https://github.com/amoree-code/ocean") #h(1fr) _TypeScript · Node.js · MCP_
-  - _Workspace and CLI:_ gives Claude, Codex, Gemini and other AI clients the same tasks and memory, on npm #site("https://amoree-code.github.io/ocean/")
-  - _Companion app and MCP servers:_ desktop dashboard, 109 RTL-ready UI components and browser control
-]
-
-#proj[
-  *Technical Support System* — Real-time Customer Communication Platform #h(1fr) _React · TypeScript · WebSocket_
-  - _Agent Dashboard:_ live chat and ticketing for hundreds of daily tickets, integrated into 10+ production platforms, in 4 languages
-  - _Web SDK:_ embeddable TypeScript chat widget isolated in Shadow DOM, designed for npm and CDN delivery
-  - _Landing Page:_ product site in Next.js with pricing and book-a-demo flow
-]
-
-#proj[
-  *Riyada* — Entrepreneurship Directorate #h(1fr) _React · Vite · Next.js_
-  - _Admin Dashboard:_ data for 500,000+ users with dynamic roles across 15+ permission levels
-  - _Landing Page:_ public site with Arabic and English localization #site("https://riyada.iq/en")
-]
-
-#kind("Dashboards")
-#proj(rule: false)[
-  *Dashboard Entrepreneurship* — Ministry of Higher Education #site("https://e.mohesr.gov.iq/ar")
-  - Control panel for 1.5M+ student and project records with role-based access for 50+ user roles
-  - Project review workflow and a messaging system handling thousands of messages daily
-]
-
-#proj[
-  *Dashboard Archive Documents* — Baghdad Chamber of Commerce #h(1fr) _React · Mantine · Hero UI_
-  - 85,000+ importer and exporter records with fast search, plus the platform landing page
-  - Separate manager and employee panels with 8 permission tiers
-]
-
-#proj[
-  *Hospital System* #h(1fr) _React · Vite · React Query_
-  - QR-based inventory tracking across 200+ rooms with live availability and access control for 15+ departments
-]
-
-#kind("Landing pages")
-#proj(rule: false)[
-  *Karwatt Taxi* #site("https://karwatt.taxi/") #h(1fr) _Next.js · Docker · nginx_
-  - Responsive landing page for a fully electric taxi platform
-]
+- Built the Baghdad Chamber of Commerce document archive: 85,000+ records, 8 permission tiers
+- Developed interactive, mobile-first interfaces across all device sizes
+- Improved website performance and SEO through optimization and best practices
 
 // ── Skills ────────────────────────────────────────────────────────────────────
 
@@ -94,16 +46,92 @@ Front-end-focused Full Stack Developer building production web applications for 
   *Front-end:* React.js, Next.js, Vue.js, Redux Toolkit, TanStack Query and Router, Vite, Framer Motion \
   *Back-end:* Node.js, NestJS, Express, RESTful APIs, WebSocket, Prisma ORM, Sequelize \
   *Databases:* PostgreSQL, MySQL, MongoDB \
-  *Languages:* HTML, CSS, JavaScript, TypeScript #h(1em) *UI Libraries:* Tailwind CSS, shadcn/ui, Mantine UI, Hero UI \
+  *Languages:* HTML, CSS, JavaScript, TypeScript \
+  *UI Libraries:* Tailwind CSS, shadcn/ui, Mantine UI, Hero UI \
   *Localization:* RTL layouts, i18n (Arabic, English, Sorani, Kurmanji) \
   *Tools:* Git/GitHub, Docker, nginx, Mapbox GL, Postman, Swagger, Apidog
+]
+
+// ── Projects ──────────────────────────────────────────────────────────────────
+
+== Projects
+
+#proj(rule: false)[
+  *Ocean* — Open-source workspace for AI coding agents #site("https://github.com/amoree-code/ocean")
+
+  _Workspace and CLI_ #site("https://amoree-code.github.io/ocean/")
+  - Gives Claude, Codex, Gemini and other AI clients the same projects, tasks, memory and rules
+  - Keeps everything in plain files on your own machine, and is published on npm
+
+  _Companion App and MCP Servers_
+  - Menu-bar desktop app with the Ocean Home dashboard
+  - 109 RTL-ready UI components and browser control for AI clients
+]
+
+#proj[
+  *Technical Support System* — Real-time Customer Communication Platform
+
+  _Agent Dashboard_
+  - Live chat between customers and agents over WebSocket, integrated into 10+ production platforms
+  - Full ticketing system for creating, viewing and managing hundreds of daily support tickets
+  - Interface in Arabic, English, Sorani and Kurmanji
+
+  _Web SDK_
+  - Embeddable TypeScript chat widget, isolated in a Shadow DOM so styles never leak in or out
+  - Self-service answers, tickets and live chat, designed for npm and CDN delivery
+
+  _Landing Page_
+  - Product site in Next.js with pricing and a book-a-demo flow
+]
+
+#proj[
+  *Riyada* — Entrepreneurship Directorate
+
+  _Admin Dashboard_
+  - Built an administrative control panel managing data for 500,000+ users
+  - Implemented dynamic roles with fine-grained access control across 15+ permission levels
+
+  _Landing Page_ #site("https://riyada.iq/en")
+  - Built the public landing page in Next.js with Arabic and English localization
+]
+
+#proj[
+  *Dashboard Entrepreneurship* — Ministry of Higher Education #site("https://e.mohesr.gov.iq/ar")
+  - Built a control panel managing 1.5M+ student and project records
+  - Implemented role-based access control supporting 50+ user roles
+  - Built a clear review workflow, from project creation to decision
+  - Developed a messaging system for students and authorities handling thousands of messages daily
+]
+
+#proj[
+  *Dashboard Archive Documents* — Baghdad Chamber of Commerce
+  - Built a document archive managing 85,000+ importer and exporter records with fast search
+  - Designed separate panels for managers and employees
+  - Implemented role-based permissions for secure document access across 8 permission tiers
+  - Built the platform landing page
+]
+
+#proj[
+  *Hospital System*
+  - Built QR-based room scanning and inventory tracking across 200+ rooms
+  - Added real-time display of rooms, equipment and item availability
+  - Implemented role-based access control for staff across 15+ departments
+]
+
+#proj[
+  *Karwatt Taxi* #site("https://karwatt.taxi/")
+  - Built a responsive landing page for a fully electric taxi platform
+  - Deployed with Docker and nginx
 ]
 
 // ── Education ───────────────────────────────────────────────────────────────────
 
 == Education
 
-#education()
-Media Technology Track #h(1fr) *Spoken Languages:* Arabic (Native), English (Intermediate, B1)
+#education(track: "Media Technology Track")
 
 // ── Languages ───────────────────────────────────────────────────────────────────
+
+== Spoken Languages
+
+Arabic (Native), English (Intermediate, B1)
