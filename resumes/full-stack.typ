@@ -3,9 +3,10 @@
 #import "/lib/education.typ": education
 
 #show: template
-#set text(size: 9.3pt)
+#set text(size: 9.2pt)
 #set page(margin: (x: 1.3cm, y: 0.8cm))
-#set par(leading: 0.55em)
+#set par(leading: 0.5em)
+#set block(spacing: 0.8em)
 
 #contact-header(name: "Ameer Abdulkareem Jabbar Lami", location: "Baghdad, Iraq")[Front-end-Focused Full Stack Developer]
 
